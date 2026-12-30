@@ -1,41 +1,55 @@
-# Ashiph | Graduate Data Scientist  
-
--  **2024 Graduate** from University of Bristol | 🎯 Currently Employed with Zenith Surveying Limited  
-- Currently mastering: **Deep Learning (PyTorch) & Big Data Tools**  
-- Passionate about: **Computer Vision, Times Series Fortcasting, Classification Tasks, NLP**  
-- Reach me: ashiphrai.work@gmail.com | [LinkedIn](www.linkedin.com/in/ashiph-rai-75609b217)   
-
----
-
-## 🛠️ Technical Toolkit  
-### Languages & Frameworks  
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)  
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)  
-
-### Tools & Platforms  
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)  
-![Tableau](https://img.shields.io/badge/Tableau-E97627?logo=tableau&logoColor=white) ![PowerBI](https://img.shields.io/badge/PowerBI-F2C811?logo=powerbi&logoColor=black)  
-
----
-
-##  Featured Projects  
-### 1. Sign Language Detection  
-Leveraging Mediapipe and OpenCV to create an application that converts ASL hand signs to letters using your device webcam.  
-- **Tech Stack**: Python, Mediapipe, OpenCV, Scikit-learn 
-- **Key Results**: Achieved 93% accuracy in classifying ASL.
-
-### 2. CNN-Based Rooftop Segmentation 
-RoofSeg: A CNN-based model for automated building top segmentation from aerial/satellite imagery. Uses semantic segmentation to generate precise masks of rooftops from plain images.  
-- **Tech Stack**: Python, PyTorch, Rasterio
-
----
-
-##  Academic Highlights  
-- **Thesis**: "A Comparison of Machine Learning Frameworks For Reducing Rates of Misdiagnosis in Dementia" (Used [ML method] to solve [problem])
-  - Reducing rates of dementia by 2-3% based on clinical questionaire data.
-  - Exploration made using Logistic Regression, Random Forests and XGB.  
-
----
-
-## Connect with me on Linkedin
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](www.linkedin.com/in/ashiph-rai-75609b217)  
+# Ashiph Rai
+ 
+**Data Scientist** | Computer vision, geospatial data and data pipelines
+ 
+I build machine learning models and data pipelines in Python, from raw data through to validated results. I hold an MEng in Engineering Mathematics from the University of Bristol and have worked on computer vision and geospatial analysis as a Graduate Data Scientist at Zenith Surveying.
+ 
+[LinkedIn](https://www.linkedin.com/in/ashiph-rai-75609b217) | [ashiphrai.work@gmail.com](mailto:ashiphrai.work@gmail.com)
+ 
+## Featured projects
+ 
+### [ONS CPI Item Indices](https://github.com/ashiph-ui/ONS-CPI-Item-Indicies)
+ 
+A PySpark pipeline that rebuilds UK Consumer Price Index item indices from the ONS's published price quotes, then checks them against the official figures.
+ 
+- Covers nine items across 2023 and 2024, from raw CSVs to Parquet to validated indices
+- 77% of 207 monthly results fall within 0.5 index points of the published value
+- Clothing and services match closely; consumer electronics diverge most, which may reflect quality adjustments that the raw quotes don't capture
+ 
+**Built with:** Python, PySpark, Parquet
+ 
+### [Sign Language Detection](https://github.com/ashiph-ui/SignLanguageDetection)
+ 
+A web app that recognises American Sign Language letters from a webcam, so users can practise and check their signing.
+ 
+- MediaPipe extracts hand landmarks, and a PyTorch neural network classifies the letter
+- 93% classification accuracy
+- FastAPI backend with a React front end
+ 
+**Built with:** Python, PyTorch, MediaPipe, OpenCV, FastAPI, React, Docker
+ 
+### [RoofSeg](https://github.com/ashiph-ui/RoofSeg)
+ 
+A convolutional neural network that outlines building rooftops in aerial imagery.
+ 
+- Encoder-decoder segmentation model trained on 512 × 512 image patches
+- Sliding-window prediction to handle large geospatial images
+ 
+**Built with:** Python, PyTorch, Rasterio
+ 
+## Technical skills
+ 
+| Area | Tools |
+|---|---|
+| Languages | Python, SQL, R |
+| Machine learning | PyTorch, scikit-learn, TensorFlow, XGBoost |
+| Computer vision and geospatial | OpenCV, MediaPipe, Rasterio |
+| Data engineering | PySpark, Docker, Git |
+| Visualisation | Power BI, Tableau |
+ 
+## Education
+ 
+**MEng Engineering Mathematics, University of Bristol** (2024)
+ 
+Thesis: *A Comparison of Machine Learning Frameworks for Reducing Rates of Misdiagnosis in Dementia*. Compared logistic regression, random forests and XGBoost on clinical questionnaire data.
+ 
