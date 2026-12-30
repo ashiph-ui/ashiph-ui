@@ -28,14 +28,6 @@ A web app that recognises American Sign Language letters from a webcam, so users
  
 **Built with:** Python, PyTorch, MediaPipe, OpenCV, FastAPI, React, Docker
  
-### [RoofSeg](https://github.com/ashiph-ui/RoofSeg)
- 
-A convolutional neural network that outlines building rooftops in aerial imagery.
- 
-- Encoder-decoder segmentation model trained on 512 × 512 image patches
-- Sliding-window prediction to handle large geospatial images
- 
-**Built with:** Python, PyTorch, Rasterio
  
 ## Technical skills
  
